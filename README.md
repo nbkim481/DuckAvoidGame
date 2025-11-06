@@ -1,2 +1,2 @@
 # DuckAvoidGame
-Pygame sample project including examples of 
+Pygame sample project including examples of keyboard control, sprite following, and collison detection.
